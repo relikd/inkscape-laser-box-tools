@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+ <style>.success { fill:#009909; }</style>
+ <path class="success" d="m0 0v24h22l12-12-12-12zm26 12c0 4-6 4-6 0s6-4 6 0z"/>
+ <path d="m24 36c-16 2-10 12-22 20 8 6 30 2 28-14z"/>
+ <path d="m35 23 27-23 2 2-21 29-13 11-1-1 12-12-4-4-12 12-1-1z"/>
+</svg>

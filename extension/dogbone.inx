@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Dogbone</name>
+  <id>de.relikd.laser-box-tools.dogbone</id>
+
+  <effect>
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Laser Box Tools"/>
+    </effects-menu>
+  </effect>
+
+  <script>
+    <command location="inx" interpreter="python">dogbone.py</command>
+  </script>
+</inkscape-extension>

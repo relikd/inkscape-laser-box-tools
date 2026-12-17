@@ -1,0 +1,177 @@
+<!-- START: relikd/laser-box-tools -->
+<child>
+  <object class="GtkPopover" id="relikd_laserboxtools_popup">
+  <child>
+    <object class="GtkBox">
+      <property name="orientation">vertical</property>
+      <property name="spacing">6</property>
+      <property name="margin">12</property>
+      <property name="visible">True</property>
+
+      <child>
+        <object class="GtkLabel">
+          <property name="visible">True</property>
+          <property name="label">Prepare for laser cutting</property>
+          <property name="xalign">0</property>
+          <attributes>
+            <attribute name="weight" value="bold"/>
+          </attributes>
+        </object>
+      </child>
+      <child>
+        <object class="GtkToolbar">
+          <property name="visible">True</property>
+          <property name="icon-size">GTK_ICON_SIZE_SMALL_TOOLBAR</property>
+          <child>
+            <object class="GtkToolButton">
+              <property name="visible">True</property>
+              <property name="label">Stitch Path</property>
+              <property name="tooltip-text">Stitch Path
+Combine individual lines into a continuous path (merge identical points).</property>
+              <property name="action-name">app.de.relikd.laser-box-tools.stitch-path</property>
+              <property name="icon-name">node-join-symbolic</property>
+            </object>
+          </child>
+          <child>
+            <object class="GtkToolItem">
+              <property name="visible">True</property>
+              <child>
+                <object class="GtkLabel">
+                  <property name="visible">True</property>
+                  <property name="label">→</property>
+                </object>
+              </child>
+            </object>
+          </child>
+          <child>
+            <object class="GtkToolButton">
+              <property name="visible">True</property>
+              <property name="label">Normalize Direction</property>
+              <property name="tooltip-text">Normalize Direction
+Normalize drawing directions, such that outside paths are always counter-clockwise and inner paths are clockwise (don't run on inner paths only, or directions will be flipped).
+- Requires: continous paths.</property>
+              <property name="action-name">app.de.relikd.laser-box-tools.normalize-direction</property>
+              <property name="icon-name">laser-box-tools-normalize-direction-symbolic</property>
+            </object>
+          </child>
+          <child>
+            <object class="GtkToolItem">
+              <property name="visible">True</property>
+              <child>
+                <object class="GtkLabel">
+                  <property name="visible">True</property>
+                  <property name="label">→</property>
+                </object>
+              </child>
+            </object>
+          </child>
+          <child>
+            <object class="GtkToolButton">
+              <property name="visible">True</property>
+              <property name="label">Dogbone</property>
+              <property name="tooltip-text">Dogbone
+On 90° corners, add overshoot loops (inner) or rounded corners (outer).
+- Requires: normalized directions.</property>
+              <property name="action-name">app.de.relikd.laser-box-tools.dogbone</property>
+              <property name="icon-name">laser-box-tools-dogbone-symbolic</property>
+            </object>
+          </child>
+        </object>
+      </child>
+
+      <child>
+        <object class="GtkLabel">
+          <property name="visible">True</property>
+          <property name="label">Align objects</property>
+          <property name="xalign">0</property>
+          <property name="margin-top">4</property>
+          <attributes>
+            <attribute name="weight" value="bold"/>
+          </attributes>
+        </object>
+      </child>
+      <child>
+        <object class="GtkToolbar">
+          <property name="visible">True</property>
+          <property name="icon-size">GTK_ICON_SIZE_SMALL_TOOLBAR</property>
+          <child>
+            <object class="GtkToolButton">
+              <property name="visible">True</property>
+              <property name="label">Rotate Align</property>
+              <property name="tooltip-text">Rotate Align
+Rotate the selected object(s) such that the longest line is axis-aligned (horizontal or vertical). Toggle between the two longest non-aligned lines (aligned lines are ignored).
+- Whole selection is treated as a single object.</property>
+              <property name="action-name">app.de.relikd.laser-box-tools.rotate-align</property>
+              <property name="icon-name">laser-box-tools-rotate-align-symbolic</property>
+            </object>
+          </child>
+        </object>
+      </child>
+
+      <child>
+        <object class="GtkLabel">
+          <property name="visible">True</property>
+          <property name="label">Minifiy XML</property>
+          <property name="xalign">0</property>
+          <property name="margin-top">4</property>
+          <attributes>
+            <attribute name="weight" value="bold"/>
+          </attributes>
+        </object>
+      </child>
+      <child>
+        <object class="GtkToolbar">
+          <property name="visible">True</property>
+          <property name="icon-size">GTK_ICON_SIZE_SMALL_TOOLBAR</property>
+          <child>
+            <object class="GtkToolButton">
+              <property name="visible">True</property>
+              <property name="label">Save Optimized</property>
+              <property name="tooltip-text">Save Optimized
+Save a copy of the file ("_optim.svg") with minified XML (using built-in Scour).
+Runs "Save As..." → "Optimized SVG" with pre-configured values.
+- Includes: Apply Style.</property>
+              <property name="action-name">app.de.relikd.laser-box-tools.save-optimized</property>
+              <property name="icon-name">laser-box-tools-save-optimized-symbolic</property>
+            </object>
+          </child>
+          <child>
+            <object class="GtkToolButton">
+              <property name="visible">True</property>
+              <property name="label">Apply Transform</property>
+              <property name="tooltip-text">Apply Transform
+Resolve "transform" attribute and apply to all geometry points (recursive, per object).</property>
+              <property name="action-name">app.de.relikd.laser-box-tools.bake-transform</property>
+              <property name="icon-name">laser-box-tools-bake-transform-symbolic</property>
+            </object>
+          </child>
+          <child>
+            <object class="GtkToolButton">
+              <property name="visible">True</property>
+              <property name="label">Apply Style</property>
+              <property name="tooltip-text">Apply Style
+Extract "style" attributes and re-write as XML properties (recursive, per object).
+- Included in: Save Optimized.</property>
+              <property name="action-name">app.de.relikd.laser-box-tools.bake-style</property>
+              <property name="icon-name">laser-box-tools-bake-style-symbolic</property>
+            </object>
+          </child>
+        </object>
+      </child>
+
+    </object>
+  </child>
+
+  </object>
+  <object class="GtkMenuButton">
+    <property name="tooltip-text">Laser Box Tools</property>
+    <property name="popover">relikd_laserboxtools_popup</property>
+    <child>
+      <object class="GtkImage">
+        <property name="icon-name">laser-box-tools-symbolic</property>
+        <property name="visible">True</property>
+      </object>
+    </child>
+  </object>
+</child>
+<!-- END: relikd/laser-box-tools -->

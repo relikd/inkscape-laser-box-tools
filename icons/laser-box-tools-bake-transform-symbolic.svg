@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+ <style>.success { fill:#009909; }</style>
+ <path d="m41 42-3 4 17 10 3-4z"/>
+ <path d="m49 26c16 3 9 12-8 13v5c24-1 29-19 8-22z"/>
+ <path d="m29.5 12v18h5v-18z"/>
+ <path d="m15 22c-20 3-18 20 8 22v-5c-17-2-23-10-8-13z"/>
+ <path d="m23 42-17 10 3 4 17-10z"/>
+ <circle class="success" cx="32" cy="39" r="10"/>
+ <path d="m32 1 6 11h-12z"/>
+ <path d="m22 23-7 6-1-9z"/>
+ <path d="m42 23 7 6 1-9z"/>
+ <path d="m1 59 5-10 6 9z"/>
+ <path d="m63 59-5-10-6 9z"/>
+</svg>

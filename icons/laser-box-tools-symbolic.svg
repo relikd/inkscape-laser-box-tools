@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+ <style>.success { fill:#009909; }</style>
+ <path d="m4 0 6 6h5l6 4h6l2 10h6l2-10h6l6-4h5l6-6z"/>
+ <rect class="success" x="30" y="24" width="4" height="28"/>
+ <circle class="success" cx="32" cy="59" r="5"/>
+ <path d="m14 48h1c4-7 11 3 14 10h1c-3-7-11-19-16-10z"/>
+ <path d="m6 58h1c3-5 3-6 22 2v-1c-18-8-20-8-23-1z"/>
+ <path d="m50 48h-1c-4-7-11 3-14 10h-1c3-7 11-19 16-10z"/>
+ <path d="m58 58h-1c-3-5-3-6-22 2v-1c18-8 20-8 23-1z"/>
+</svg>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Stitch Path</name>
+  <id>de.relikd.laser-box-tools.stitch-path.with-options</id>
+
+  <label>
+    Maximum distance between points to consider both points equal.
+    Points are NOT sorted by distance.
+    The first matching point within this threshold will be stitched to the previous.
+  </label>
+  <param name="tolerance" type="float" min="0" max="100" precision="8"
+    gui-text="Tolerance (px)" gui-description="default: 0.01">0.01</param>
+
+  <effect>
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Laser Box Tools"/>
+    </effects-menu>
+  </effect>
+
+  <script>
+    <command location="inx" interpreter="python">stitch_path.py</command>
+  </script>
+</inkscape-extension>

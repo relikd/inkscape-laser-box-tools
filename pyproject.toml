@@ -1,0 +1,51 @@
+[project]
+name = "inkscape-laser-box-tools"
+version = "1.0.0"
+requires-python = ">=3.9"
+
+[tool.zuban]
+python_version = "3.9"
+strict = true
+disallow_untyped_calls = false
+disallow_untyped_defs = true
+disallow_any_unimported = true
+no_implicit_optional = true
+check_untyped_defs = true
+warn_return_any = true
+show_error_codes = true
+warn_unused_ignores = true
+mypy_path = [
+	# resolves to Inkscape.app/Contents/Resources/share/inkscape/extensions/
+	"$STUBS_DIR/inkscape/extensions",
+]
+
+[tool.ruff]
+line-length = 80
+target-version = "py39"
+
+[tool.ruff.format]
+quote-style = "single"
+
+[tool.ruff.lint]
+# Enable preview rules.
+preview = true
+# Allow fix for all enabled rules (when `--fix`) is provided.
+fixable = ["ALL"]
+select = ["ALL"]
+# Refer to https://docs.astral.sh/ruff/rules/
+ignore = [
+  "CPY001", # missing-copyright-notice
+  "D10", # missing doc-strings
+  "D200", # unnecessary-multiline-docstring
+  "D205", # missing-blank-line-after-summary
+  "D212", # multi-line-summary-first-line
+  "D300", # triple-single-quotes
+  "D413", # missing-blank-line-after-last-docstring-section
+  "DOC201", # require docstring return type
+  "DOC402", # require docstring yield type
+  "INP001", # implicit-namespace-package
+  "Q00", # bad quotes
+  "RUF105", # noqa-comments
+  "TD002", # missing-todo-author
+  "TD003", # missing-todo-link
+]

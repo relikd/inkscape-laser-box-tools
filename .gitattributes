@@ -1,0 +1,8 @@
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/doc/ export-ignore
+/doc/** export-ignore
+/Makefile export-ignore
+/pyproject.toml export-ignore
+/test/ export-ignore
+/test/** export-ignore

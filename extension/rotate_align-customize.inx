@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Rotate Align</name>
+  <id>de.relikd.laser-box-tools.rotate-align.with-options</id>
+
+  <label>
+    This action looks at all selected paths and finds the longest line segment which isn't already aligned.
+    Running this action on a triangle will toggle between the two longest lines.
+  </label>
+
+  <spacer />
+  <label appearance="header">Alignment</label>
+
+  <param name="mode" type="optiongroup" appearance="minimal"
+      gui-text="Rotate selected objects" gui-description="default: as-group">
+    <option value="as-group">As a group</option>
+    <option value="for-each">Each object individually</option>
+  </param>
+
+  <spacer />
+  <label appearance="header">Detection</label>
+
+  <param name="min-length" type="float" min="0" max="1e12" precision="8"
+    gui-text="Ignore line segments smaller than this. Min-Length (px)" gui-description="default: 0.001">0.001</param>
+
+  <param name="angle-tolerance" type="float" min="0" max="44.999" precision="3"
+    gui-text="Ignore lines which are already axis-aligned. Angle-Tolerance (in degrees)" gui-description="default: 0.01">0.01</param>
+
+  <effect>
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Laser Box Tools"/>
+    </effects-menu>
+  </effect>
+
+  <script>
+    <command location="inx" interpreter="python">rotate_align.py</command>
+  </script>
+</inkscape-extension>

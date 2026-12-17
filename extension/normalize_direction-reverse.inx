@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Normalize Direction (reverse)</name>
+  <id>de.relikd.laser-box-tools.normalize-direction.reversed</id>
+
+  <param name="reverse" type="bool" gui-hidden="true">true</param>
+
+  <effect>
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Laser Box Tools"/>
+    </effects-menu>
+  </effect>
+
+  <script>
+    <command location="inx" interpreter="python">normalize_direction.py</command>
+  </script>
+</inkscape-extension>

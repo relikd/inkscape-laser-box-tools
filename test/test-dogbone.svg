@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 300"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd">
+
+  <!--
+  Columns:
+
+   cw: clockwise
+   ccw: counter-clockwise
+   P3: z closes with line to M (Z != M)
+   P4: z ends on M, thus line has length zero
+
+   1 cw, P3
+   2 ccw, P3
+   3 cw, P4
+   4 ccw, P4
+   5 cw, same inner (outer: P3, inner: P4)
+   6 cw, opposite inner (outer: P4, inner: P3)
+   7 ccw, same inner (outer: P3, inner: P4)
+   8 ccw, opposite inner (outer: P4, inner: P3)
+   9 cw, P3 rotated
+   10 ccw, P3 rotated
+   11 cw, P4 rotated
+   12 ccw, P4 rotated
+   13 multiple subpaths, cw outer / ccw inner (second outer+inner: P4)
+   14 multiple subpaths, ccw outer / cw inner (second outer+inner: P4)
+
+   With 60x50 cell.
+  -->
+  <text x="80" y="10" sodipodi:insensitive="true">c2</text>
+  <text x="140" y="10" sodipodi:insensitive="true">c3</text>
+  <text x="200" y="10" sodipodi:insensitive="true">c4</text>
+  <text x="260" y="10" sodipodi:insensitive="true">c5</text>
+  <text x="320" y="10" sodipodi:insensitive="true">c6</text>
+  <text x="380" y="10" sodipodi:insensitive="true">c7</text>
+  <text x="440" y="10" sodipodi:insensitive="true">c8</text>
+  <text x="520" y="10" sodipodi:insensitive="true">c9</text>
+  <text x="580" y="10" sodipodi:insensitive="true">c10</text>
+  <text x="640" y="10" sodipodi:insensitive="true">c11</text>
+  <text x="700" y="10" sodipodi:insensitive="true">c12</text>
+  <text x="750" y="10" sodipodi:insensitive="true">c13</text>
+  <text x="850" y="10" sodipodi:insensitive="true">c14</text>
+
+  <!-- Row 1: reference -->
+  <text x="2" y="10" sodipodi:insensitive="true">r1 reference</text>
+  <path id="r1c1" d="M10 15 h40 v30 h-40 z"/>
+  <path id="r1c2" d="M70 15 v30 h40 v-30 z"/>
+  <path id="r1c3" d="M130 15 h40 v30 h-40 v-30 z"/>
+  <path id="r1c4" d="M190 15 v30 h40 v-30 h-40 z"/>
+  <path id="r1c5" fill-rule="evenodd" d="M250 15 h40 v30 h-40 z m9 8 h20 v14 h-20 v-14 z"/>
+  <path id="r1c6" fill-rule="evenodd" d="M310 15 h40 v30 h-40 v-30 z m9 8 v14 h20 v-14 z"/>
+  <path id="r1c7" fill-rule="evenodd" d="M370 15 v30 h40 v-30 z m9 8 v14 h20 v-14 h-20 z"/>
+  <path id="r1c8" fill-rule="evenodd" d="M430 15 v30 h40 v-30 h-40 z m9 8 h20 v14 h-20 z"/>
+  <path id="r1c9" d="M510 1 l32 24 l-18 24 l-32-24 z"/>
+  <path id="r1c10" d="M570 1 l-18 24 l32 24 l18-24 z"/>
+  <path id="r1c11" d="M630 1 l32 24 l-18 24 l-32-24 l18-24 z"/>
+  <path id="r1c12" d="M690 1 l-18 24 l32 24 l18-24 l-32-24 z"/>
+  <path id="r1c13" fill-rule="evenodd" d="M730 15 h40 v30 h-40 z m9 8 v14 h20 v-14 z m40 -19 h40 v30 h-40 v-30 z m9 8 v14 h20 v-14 h-20 z"/>
+  <path id="r1c14" fill-rule="evenodd" d="M830 15 v30 h40 v-30 z m9 8 h20 v14 h-20 z m40 -19 v30 h40 v-30 h-40 z m9 8 h20 v14 h-20 v-14 z"/>
+
+  <!-- Row 2: zero-length vector immediately after the opening m -->
+  <text x="2" y="60" sodipodi:insensitive="true">r2 zero-length vector immediately after the opening m</text>
+  <path id="r2c1" d="M10 65 v0 h40 v30 h-40 z"/>
+  <path id="r2c2" d="M70 65 v0 v30 h40 v-30 z"/>
+  <path id="r2c3" d="M130 65 v0 h40 v30 h-40 v-30 z"/>
+  <path id="r2c4" d="M190 65 v0 v30 h40 v-30 h-40 z"/>
+  <path id="r2c5" fill-rule="evenodd" d="M250 65 v0 h40 v30 h-40 z m9 8 h20 v14 h-20 v-14 z"/>
+  <path id="r2c6" fill-rule="evenodd" d="M310 65 v0 h40 v30 h-40 v-30 z m9 8 v14 h20 v-14 z"/>
+  <path id="r2c7" fill-rule="evenodd" d="M370 65 v0 v30 h40 v-30 z m9 8 v14 h20 v-14 h-20 z"/>
+  <path id="r2c8" fill-rule="evenodd" d="M430 65 v0 v30 h40 v-30 h-40 z m9 8 h20 v14 h-20 z"/>
+  <path id="r2c9" d="M510 51 v0 l32 24 l-18 24 l-32-24 z"/>
+  <path id="r2c10" d="M570 51 v0 l-18 24 l32 24 l18-24 z"/>
+  <path id="r2c11" d="M630 51 v0 l32 24 l-18 24 l-32-24 l18-24 z"/>
+  <path id="r2c12" d="M690 51 v0 l-18 24 l32 24 l18-24 l-32-24 z"/>
+  <path id="r2c13" fill-rule="evenodd" d="M730 65 v0 h40 v30 h-40 z m9 8 v14 h20 v-14 z m40 -19 v0 h40 v30 h-40 v-30 z m9 8 v14 h20 v-14 h-20 z"/>
+  <path id="r2c14" fill-rule="evenodd" d="M830 65 v0 v30 h40 v-30 z m9 8 h20 v14 h-20 z m40 -19 v0 v30 h40 v-30 h-40 z m9 8 h20 v14 h-20 v-14 z"/>
+
+  <!-- Row 3: zero-length vector immediately before z -->
+  <text x="2" y="110" sodipodi:insensitive="true">r3 zero-length vector immediately before z</text>
+  <path id="r3c1" d="M10 115 h40 v30 h-40 v0 z"/>
+  <path id="r3c2" d="M70 115 v30 h40 v-30 v0 z"/>
+  <path id="r3c3" d="M130 115 h40 v30 h-40 v-30 v0 z"/>
+  <path id="r3c4" d="M190 115 v30 h40 v-30 h-40 v0 z"/>
+  <path id="r3c5" fill-rule="evenodd" d="M250 115 h40 v30 h-40 v0 z m9 8 h20 v14 h-20 v-14 z"/>
+  <path id="r3c6" fill-rule="evenodd" d="M310 115 h40 v30 h-40 v-30 v0 z m9 8 v14 h20 v-14 z"/>
+  <path id="r3c7" fill-rule="evenodd" d="M370 115 v30 h40 v-30 v0 z m9 8 v14 h20 v-14 h-20 z"/>
+  <path id="r3c8" fill-rule="evenodd" d="M430 115 v30 h40 v-30 h-40 v0 z m9 8 h20 v14 h-20 z"/>
+  <path id="r3c9" d="M510 101 l32 24 l-18 24 l-32-24 v0 z"/>
+  <path id="r3c10" d="M570 101 l-18 24 l32 24 l18-24 v0 z"/>
+  <path id="r3c11" d="M630 101 l32 24 l-18 24 l-32-24 l18-24 v0 z"/>
+  <path id="r3c12" d="M690 101 l-18 24 l32 24 l18-24 l-32-24 v0 z"/>
+  <path id="r3c13" fill-rule="evenodd" d="M730 115 h40 v30 h-40 v0 z m9 8 v14 h20 v-14 z m40 -19 h40 v30 h-40 v-30 v0 z m9 8 v14 h20 v-14 h-20 z"/>
+  <path id="r3c14" fill-rule="evenodd" d="M830 115 v30 h40 v-30 v0 z m9 8 h20 v14 h-20 z m40 -19 v30 h40 v-30 h-40 v0 z m9 8 h20 v14 h-20 v-14 z"/>
+
+  <!-- Row 4: zero-length vector between the last two drawn edges -->
+  <text x="2" y="160" sodipodi:insensitive="true">r4 zero-length vector between the last two drawn edges</text>
+  <path id="r4c1" d="M10 165 h40 v30 v0 h-40 z"/>
+  <path id="r4c2" d="M70 165 v30 h40 v0 v-30 z"/>
+  <path id="r4c3" d="M130 165 h40 v30 h-40 v0 v-30 z"/>
+  <path id="r4c4" d="M190 165 v30 h40 v-30 v0 h-40 z"/>
+  <path id="r4c5" fill-rule="evenodd" d="M250 165 h40 v30 v0 h-40 z m9 8 h20 v14 h-20 v-14 z"/>
+  <path id="r4c6" fill-rule="evenodd" d="M310 165 h40 v30 h-40 v0 v-30 z m9 8 v14 h20 v-14 z"/>
+  <path id="r4c7" fill-rule="evenodd" d="M370 165 v30 h40 v0 v-30 z m9 8 v14 h20 v-14 h-20 z"/>
+  <path id="r4c8" fill-rule="evenodd" d="M430 165 v30 h40 v-30 v0 h-40 z m9 8 h20 v14 h-20 z"/>
+  <path id="r4c9" d="M510 151 l32 24 l-18 24 v0 l-32-24 z"/>
+  <path id="r4c10" d="M570 151 l-18 24 l32 24 v0 l18-24 z"/>
+  <path id="r4c11" d="M630 151 l32 24 l-18 24 l-32-24 v0 l18-24 z"/>
+  <path id="r4c12" d="M690 151 l-18 24 l32 24 l18-24 v0 l-32-24 z"/>
+  <path id="r4c13" fill-rule="evenodd" d="M730 165 h40 v30 v0 h-40 z m9 8 v14 h20 v-14 z m40 -19 h40 v30 h-40 v0 v-30 z m9 8 v14 h20 v-14 h-20 z"/>
+  <path id="r4c14" fill-rule="evenodd" d="M830 165 v30 h40 v0 v-30 z m9 8 h20 v14 h-20 z m40 -19 v30 h40 v-30 v0 h-40 z m9 8 h20 v14 h-20 v-14 z"/>
+
+  <!-- Row 5: one zero-length vector at a perpendicular corner -->
+  <text x="2" y="210" sodipodi:insensitive="true">r5 one zero-length vector at a perpendicular corner</text>
+  <path id="r5c1" d="M10 215 h40 v0 v30 h-40 z"/>
+  <path id="r5c2" d="M70 215 v30 v0 h40 v-30 z"/>
+  <path id="r5c3" d="M130 215 h40 v0 v30 h-40 v-30 z"/>
+  <path id="r5c4" d="M190 215 v30 v0 h40 v-30 h-40 z"/>
+  <path id="r5c5" fill-rule="evenodd" d="M250 215 h40 v0 v30 h-40 z m9 8 h20 v14 h-20 v-14 z"/>
+  <path id="r5c6" fill-rule="evenodd" d="M310 215 h40 v0 v30 h-40 v-30 z m9 8 v14 h20 v-14 z"/>
+  <path id="r5c7" fill-rule="evenodd" d="M370 215 v30 h40 v0 v-30 z m9 8 v14 h20 v-14 h-20 z"/>
+  <path id="r5c8" fill-rule="evenodd" d="M430 215 v30 h40 v0 v-30 h-40 z m9 8 h20 v14 h-20 z"/>
+  <path id="r5c9" d="M510 201 l32 24 v0 l-18 24 l-32-24 z"/>
+  <path id="r5c10" d="M570 201 l-18 24 v0 l32 24 l18-24 z"/>
+  <path id="r5c11" d="M630 201 l32 24 v0 l-18 24 l-32-24 l18-24 z"/>
+  <path id="r5c12" d="M690 201 l-18 24 v0 l32 24 l18-24 l-32-24 z"/>
+  <path id="r5c13" fill-rule="evenodd" d="M730 215 h40 v0 v30 h-40 z m9 8 v14 h20 v-14 z m40 -19 h40 v0 v30 h-40 v-30 z m9 8 v14 h20 v-14 h-20 z"/>
+  <path id="r5c14" fill-rule="evenodd" d="M830 215 v30 v0 h40 v-30 z m9 8 h20 v14 h-20 z m40 -19 v30 v0 h40 v-30 h-40 z m9 8 h20 v14 h-20 v-14 z"/>
+
+  <!-- Row 6: two zero-length vectors at a perpendicular corner -->
+  <text x="2" y="260" sodipodi:insensitive="true">r6 two zero-length vectors at a perpendicular corner</text>
+  <path id="r6c1" d="M10 265 h40 v0 v0 v30 h-40 z"/>
+  <path id="r6c2" d="M70 265 v30 v0 v0 h40 v-30 z"/>
+  <path id="r6c3" d="M130 265 h40 v0 v0 v30 h-40 v-30 z"/>
+  <path id="r6c4" d="M190 265 v30 v0 v0 h40 v-30 h-40 z"/>
+  <path id="r6c5" fill-rule="evenodd" d="M250 265 h40 v0 v0 v30 h-40 z m9 8 h20 v14 h-20 v-14 z"/>
+  <path id="r6c6" fill-rule="evenodd" d="M310 265 h40 v0 v0 v30 h-40 v-30 z m9 8 v14 h20 v-14 z"/>
+  <path id="r6c7" fill-rule="evenodd" d="M370 265 v30 v0 v0 h40 v-30 z m9 8 v14 h20 v-14 h-20 z"/>
+  <path id="r6c8" fill-rule="evenodd" d="M430 265 v30 v0 v0 h40 v-30 h-40 z m9 8 h20 v14 h-20 z"/>
+  <path id="r6c9" d="M510 251 l32 24 v0 v0 l-18 24 l-32-24 z"/>
+  <path id="r6c10" d="M570 251 l-18 24 v0 v0 l32 24 l18-24 z"/>
+  <path id="r6c11" d="M630 251 l32 24 v0 v0 l-18 24 l-32-24 l18-24 z"/>
+  <path id="r6c12" d="M690 251 l-18 24 v0 v0 l32 24 l18-24 l-32-24 z"/>
+  <path id="r6c13" fill-rule="evenodd" d="M730 265 h40 v0 v0 v30 h-40 z m9 8 v14 h20 v-14 z m40 -19 h40 v0 v0 v30 h-40 v-30 z m9 8 v14 h20 v-14 h-20 z"/>
+  <path id="r6c14" fill-rule="evenodd" d="M830 265 v30 v0 v0 h40 v-30 z m9 8 h20 v14 h-20 z m40 -19 v30 v0 v0 h40 v-30 h-40 z m9 8 h20 v14 h-20 v-14 z"/>
+
+</svg>

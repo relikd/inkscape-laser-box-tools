@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Dogbone</name>
+  <id>de.relikd.laser-box-tools.dogbone.with-options</id>
+
+  <hbox>
+    <param name="inner-corners" type="optiongroup" appearance="minimal"
+        gui-text="Inner corners" gui-description="default: loop">
+      <option value="loop">loop</option>
+      <option value="rounded">rounded</option>
+      <option value="corner">corner</option>
+    </param>
+    <param name="corner-size-inner" type="float" min="0" max="1e12" precision="3"
+      gui-text="Inner corner size (px)" gui-description="default: 0.1">0.1</param>
+  </hbox>
+  <hbox>
+    <param name="outer-corners" type="optiongroup" appearance="minimal"
+        gui-text="Outer corners" gui-description="default: rounded">
+      <option value="rounded">rounded</option>
+      <option value="loop">loop</option>
+      <option value="corner">corner</option>
+    </param>
+    <param name="corner-size-outer" type="float" min="0" max="1e12" precision="3"
+      gui-text="Outer corner size (px)" gui-description="default: 0.1">0.1</param>
+  </hbox>
+  <param name="reverse-direction" type="bool"
+    gui-text="Reverse inner / outer" gui-description="default: false">false</param>
+
+  <spacer />
+  <label appearance="header">Corner Detection</label>
+
+  <param name="tolerance" type="float" min="0" max="44.999" precision="3"
+    gui-text="Tolerance in degrees (90° +/- tolerance)." gui-description="default: 5">5</param>
+
+  <effect>
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Laser Box Tools"/>
+    </effects-menu>
+  </effect>
+
+  <script>
+    <command location="inx" interpreter="python">dogbone.py</command>
+  </script>
+</inkscape-extension>
