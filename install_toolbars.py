@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # ruff: noqa: T201  # allow print()
+import contextlib
 import re
 import sys
 from argparse import ArgumentParser
@@ -20,7 +21,7 @@ args = parser.parse_args()
 
 INK_USER: Path = args.user_path
 INK_SYSTEM: Path = args.system_path
-ICON_SIZE: int | None = args.icon_size
+ICON_SIZE: int = args.icon_size or 0
 
 if (INK_SYSTEM / 'preferences.xml').exists():
     print('ERROR: Maybe you switched argument order? '
@@ -60,10 +61,8 @@ def choose_icon_size() -> int:
     choices = [16, 24, 32, 48]
     ans = 0
     while ans < 1 or len(choices) < ans:
-        try:  # noqa: SIM105
+        with contextlib.suppress(ValueError):
             ans = int(input('choose icon size [1-4]: '))
-        except ValueError:
-            pass
     return choices[ans]
 
 
