@@ -10,14 +10,14 @@ Requires Inkscape v1.4+
 
 ## Install
 
-On Linux and macOS, you can run `install.sh`.
+On Linux and macOS, you can run `python3 install.py`.
 For Windows, or in case of any install errors, read the [INSTALL.md](INSTALL.md).
 
 The install adds a new popup button to your commands toolbar (image above).
 
 ### Update
 
-Download the new version (or `git pull`), then re-run `install.sh`.
+Download the new version (or `git pull`), then re-run `install.py`.
 It will apply all updates automatically.
 
 
@@ -55,8 +55,8 @@ Extract "style" attributes and re-write as XML properties (recursive, per object
 
 ## Toolbar customization
 
-When you run `install.sh` (or `install_toolbars.py`), it will replace any existing ui configuration.
-Therefore, for customizations you have two options:
+When you run `install.py`, it will replace any existing ui configuration.
+To keep your customizations you have three options:
 
 a) Modify the original ui file in the user-data directory and
 add `<!--keep-->` somewhere between the comments `START` and `END` tags.
@@ -67,8 +67,10 @@ If you use `git pull` for updates, you'll get a notification (merge conflict) if
 You can then decide if you want to keep or discard the new changes.
 (assuming you know how to use git).
 
-Alternatively, delete the ui files in this `ui/` folder –
-if there are no files, nothing can be updated.
+c) Run install with the `--no-ui` flag. This skips the install step for all ui files.
+
+Alternatively, delete the `.ui` files in this `ui/` folder (or the `ui` folder itself) –
+if there are no files, nothing will be updated.
 
 
 ### Toolbar icon size
@@ -80,6 +82,6 @@ So when you later change your toolbar icon size, the "Laser Box Tools" popup wil
 Either re-run the installer, or provide a fixed icon size:
 
 ```sh
-./install.sh -i 32
+./install.py -i 32
 ```
 (one of: 16, 24, 32, 48)
